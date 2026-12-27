@@ -51,11 +51,14 @@ function fitPortrait(box){var im=box.querySelector('img');if(!im)return;var f=fu
 function show(i){opened=(i+lbl.length)%lbl.length;var w=lbl[opened],h='',id=SH.ytId(w.link),im=w.thumb||w.src,hn=SH.host(w.link);
   if(id)h='<div class="yt" data-id="'+E(id)+'"><img alt="" src="'+E(im)+'"><button type="button" class="ytp" aria-label="Play video: '+E(w.title)+'">'+SH.PLAY+'</button></div>';
   else if(w.type==='video'&&w.link)h='<a class="yt" href="'+E(SH.safe(w.link))+'" target="_blank" rel="noopener" aria-label="Watch on '+hn+': '+E(w.title)+' (opens in a new tab)"><img alt="" src="'+E(im)+'"><span class="ytp">'+SH.PLAY+'</span></a>';
+  else if(w.images&&w.images.length>1){h='<img id="lbm" alt="'+E(w.title)+'" src="'+E(w.images[0].src)+'">'}
   else h='<img alt="'+E(w.title)+'" src="'+E(im)+'">';
   var meta=[SH.orgName(w.org),w.tag||'',w.year||'',w.dur||''].filter(Boolean).map(function(t){return'<span>'+E(t)+'</span>'}).join('');
   var lk=w.link?'<a class="ext" href="'+E(SH.safe(w.link))+'" target="_blank" rel="noopener">'+(w.type==='video'?'Watch on ':'View on ')+hn+' <span aria-hidden="true">↗</span></a>':'';
+  if(w.images&&w.images.length>1&&!id)h+='<div class="lb-th" role="group" aria-label="Album images">'+w.images.map(function(a,n){return'<button type="button" data-n="'+n+'"'+(n?'':' class="on" aria-current="true"')+' aria-label="Image '+(n+1)+' of '+w.images.length+'"><img alt="" src="'+E(a.src)+'" loading="lazy"></button>'}).join('')+'</div>';
   h+='<div class="lb-cap"><b>'+E(w.title)+'</b><div class="m">'+meta+'</div>'+lk+'</div>';lbi.innerHTML=h;var yb=lbi.querySelector('.yt');if(yb)fitPortrait(yb)}
 function lock(on){[].forEach.call(D.body.children,function(el){if(el!==lb&&el.tagName!=='SCRIPT'){try{el.inert=on}catch(_){}}})}
+D.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.lb-th button');if(!b)return;var w=lbl[opened],m=D.getElementById('lbm');if(!w||!w.images||!m)return;var a=w.images[+b.getAttribute('data-n')];if(!a)return;m.src=a.src;[].forEach.call(b.parentNode.children,function(x){x.classList.remove('on');x.removeAttribute('aria-current')});b.classList.add('on');b.setAttribute('aria-current','true')});
 SH.openLB=function(i,arr){lbl=arr;lastFocus=D.activeElement;show(i);lb.classList.add('on');D.body.style.overflow='hidden';lock(true);lb.querySelector('.x').focus()};
 function closeLB(){lb.classList.remove('on');D.body.style.overflow='';lbi.innerHTML='';lock(false);if(lastFocus&&lastFocus.focus)lastFocus.focus()}
 function initLB(){D.body.appendChild(lb);lbi=D.getElementById('lbi');

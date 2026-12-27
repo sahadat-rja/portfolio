@@ -1371,6 +1371,60 @@ window.SITE={
    "w": 718,
    "h": 718,
    "cat": "poster"
+  },
+  {
+   "id": "w84",
+   "org": "ibt",
+   "type": "design",
+   "cat": "event",
+   "title": "সুন্নাহ কনফারেন্স ২০২৪ · ভেন্যু ব্র্যান্ডিং",
+   "tag": "Sunnah Conference 2024 · venue branding",
+   "src": "work/ibt/design/sunnah24-venue-1.webp",
+   "w": 1400,
+   "h": 1050,
+   "year": "2024",
+   "images": [
+    {
+     "src": "work/ibt/design/sunnah24-venue-1.webp",
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "src": "work/ibt/design/sunnah24-venue-2.webp",
+     "w": 1050,
+     "h": 1400
+    },
+    {
+     "src": "work/ibt/design/sunnah24-venue-3.webp",
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "src": "work/ibt/design/sunnah24-venue-4.webp",
+     "w": 1050,
+     "h": 1400
+    },
+    {
+     "src": "work/ibt/design/sunnah24-venue-5.webp",
+     "w": 1050,
+     "h": 1400
+    },
+    {
+     "src": "work/ibt/design/sunnah24-venue-6.webp",
+     "w": 1050,
+     "h": 1400
+    },
+    {
+     "src": "work/ibt/design/sunnah24-venue-7.webp",
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "src": "work/ibt/design/sunnah24-venue-8.webp",
+     "w": 1400,
+     "h": 1050
+    }
+   ]
   }
  ],
  "hero": [
