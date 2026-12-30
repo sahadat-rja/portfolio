@@ -591,3 +591,9 @@ input,textarea,[contenteditable=""],[contenteditable="true"]{cursor:text}
 .contact .cl.wa .cx b{color:var(--a)}
 @media(max-width:640px){.contact .cact{display:grid;grid-template-columns:1fr 1fr;gap:10px}.contact .cact .btn{white-space:nowrap;padding-inline:12px;font-size:14px;justify-content:center;text-align:center}.contact .cact .copied{grid-column:1/-1}}
 .lbr .lbn{color:var(--mut)}
+/* QC round: sites cards breathe, side reels brighter */
+.sites{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.sites{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.sites{grid-template-columns:minmax(0,1fr)}}
+.sites .mn{font-size:13.5px}
+.vr.reels .rc:not(.on) .rcf{filter:brightness(.8) saturate(.92)}
