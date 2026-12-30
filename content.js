@@ -179,7 +179,7 @@ window.SITE={
    "year": "2019",
    "name": "Where it began",
    "role": "Economics student · Dhaka",
-   "desc": "I began my B.S.S (Hons) in Economics at Habibullah Bahar University in 2019. Alongside my studies, I started working in design and video from 2020.",
+   "desc": "I began my B.S.S (Hons) in Economics at Habibullah Bahar University in 2019. Alongside my studies, I started working in design and video from 2021.",
    "chips": [
     "Economics",
     "B.S.S (Hons)"
@@ -329,7 +329,7 @@ window.SITE={
   "sub": "Brand and graphic design, video production, live streaming and the technical work that keeps every programme running.",
   "cta1": "See the work",
   "cta2": "Get in touch",
-  "tagline": "Designing and producing visual content since 2020",
+  "tagline": "Designing and producing visual content since 2021",
   "roles": "Brand identity · Video production · Live & event operations · Digital content",
   "cv": "cv/Sahadat-Hossain-CV.pdf",
   "cvLabel": "Download CV"
@@ -3589,9 +3589,7 @@ window.SITE={
    "w": 960,
    "h": 540,
    "featured": true,
-   "cat": "vreel",
-   "rv": "work/reels/1284768883661584.mp4",
-   "rp": "work/reels/1284768883661584.webp"
+   "cat": "vreel"
   },
   {
    "id": "w260",
@@ -3757,7 +3755,7 @@ window.SITE={
    "label": "Videos edited"
   },
   "years": {
-   "value": "5+",
+   "value": "6+",
    "label": "Years of experience"
   },
   "orgs": {

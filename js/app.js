@@ -17,7 +17,7 @@ SH.ready.then(function(S){
   /* ---- numbers: your own value if set in the admin, else counted from the works ---- */
   var cnt={design:W.filter(function(w){return w.type==='design'}).length,video:W.filter(function(w){return w.type==='video'}).length};
   var orgsAll=Object.keys(S.orgs||{}).filter(function(k){return W.some(function(w){return w.org===k})}),ST=S.stats||{};
-  var auto={designs:cnt.design,videos:cnt.video,orgs:orgsAll.length,years:'5+'},dflt={designs:['Designs','Designs in portfolio'],videos:['Videos','Videos in portfolio'],years:['Years of experience','Years of experience'],orgs:['Organisations','Organisations worked with']};
+  var auto={designs:cnt.design,videos:cnt.video,orgs:orgsAll.length,years:'6+'},dflt={designs:['Designs','Designs in portfolio'],videos:['Videos','Videos in portfolio'],years:['Years of experience','Years of experience'],orgs:['Organisations','Organisations worked with']};
   [].forEach.call(D.querySelectorAll('[data-st]'),function(el){var k=el.getAttribute('data-st'),c=ST[k]||{},b=el.querySelector('b'),sp=el.querySelector('span'),ct=el.classList.contains('ct');
     if(c.value){b.textContent=c.value;sp.textContent=c.label||dflt[k][ct?1:0]}else{b.textContent=auto[k];sp.textContent=(k==='years'&&c.label)?c.label:dflt[k][ct?1:0]}});
   /* ---- motion utilities (reusable): SH.count, SH.stagger ---- */
@@ -150,13 +150,13 @@ SH.ready.then(function(S){
     ul.innerHTML=vids.map(function(w,i){var id=yid(w);
       return'<li class="rc"><button type="button" class="rcb" data-i="'+i+'" aria-label="'+E(w.title)+', '+E(SH.orgName(w.org))+(id?', video':', video on '+SH.host(w.link))+'">'+
         '<span class="rcf"><img src="'+E(w.rp)+'" width="540" height="960" alt="" draggable="false"'+(i>2?' loading="lazy"':'')+' decoding="async" onerror="this.style.opacity=0"><video class="rcm" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" data-src="'+E(w.rv)+'"></video><span class="rcp" aria-hidden="true"></span><span class="rtg" aria-hidden="true">'+E(SH.orgName(w.org))+'</span>'+
-        '<span class="pb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>'+'<span class="rct" aria-hidden="true">'+E(w.title)+'</span></span></button></li>'}).join('');
+        '<span class="pb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>'+'</span></button></li>'}).join('');
     items=[].slice.call(ul.children);vr.hidden=false;
     function nearest(){var c=trk.scrollLeft+trk.clientWidth/2,best=0,bd=1e9;items.forEach(function(li,i){var d=Math.abs(li.offsetLeft+li.offsetWidth/2-c);if(d<bd){bd=d;best=i}});return best}
     function centre(i,smooth){var li=items[Math.max(0,Math.min(n-1,i))];if(!li)return;trk.scrollTo({left:li.offsetLeft+li.offsetWidth/2-trk.clientWidth/2,behavior:(smooth&&!RM)?'smooth':'auto'})}
     function lay(){var c=trk.scrollLeft+trk.clientWidth/2;items.forEach(function(li){var w=li.offsetWidth,d=(li.offsetLeft+w/2-c)/w,a=Math.min(Math.abs(d),2.2),sg=d<0?-1:1;
       li.style.transform='translateX('+(-sg*Math.min(a,2.2)*w*.34).toFixed(0)+'px) translateZ('+(-a*110).toFixed(0)+'px) rotateY('+(-sg*Math.min(a,1.3)*34).toFixed(1)+'deg) scale('+(1-Math.min(a,2)*.07).toFixed(3)+')';li.style.opacity=(1-Math.min(a,2.2)*.2).toFixed(2);li.style.zIndex=String(100-Math.round(a*10))})}
-    function setInfo(i){if(i===cur)return;cur=i;var w=vids[i];if(amb)amb.style.backgroundImage='url('+w.rp+')';$('vt').textContent=w.title;$('vm').textContent=[SH.orgName(w.org),w.tag].filter(Boolean).join(' · ');$('vn').textContent=(i+1<10?'0':'')+(i+1)+' / '+(n<10?'0':'')+n;$('vs').textContent='Video '+(i+1)+' of '+n+': '+w.title;
+    function setInfo(i){if(i===cur)return;cur=i;var w=vids[i];if(amb)amb.style.backgroundImage='url('+w.rp+')';$('vt').textContent=SH.orgName(w.org);$('vm').textContent='';$('vn').textContent=(i+1<10?'0':'')+(i+1)+' / '+(n<10?'0':'')+n;$('vs').textContent='Video '+(i+1)+' of '+n+': '+w.title;
       items.forEach(function(li,k){li.classList.toggle('on',k===i)});stop();clearTimeout(playT);playT=setTimeout(play,RM?1e9:(coarse?1300:650))}
     var offMsg=null;function stop(){if(offMsg){offMsg();offMsg=null}if(playLi){var f=playLi.querySelector('iframe');if(f)f.remove();var v=playLi.querySelector('video');if(v){try{v.pause()}catch(_){}}playLi.classList.remove('pl');playLi=null}}
     var cn=navigator.connection||{},lite=!!(cn.saveData||/(^|-)2g$|^3g$/.test(cn.effectiveType||'')),coarse=!!(window.matchMedia&&matchMedia('(pointer:coarse)').matches);
