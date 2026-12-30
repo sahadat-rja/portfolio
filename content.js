@@ -45,9 +45,9 @@ window.SITE={
    "invite": "Brand identity, design, video or live production for your organisation: tell me what you need and I will get back to you."
   },
   "sites": {
-   "label": "Websites",
+   "label": "Websites & pages",
    "title": "Sites I work with.",
-   "sub": "Four organisations, each with its own website."
+   "sub": "The organisations I work with: their websites and Facebook pages."
   }
  },
  "acts": [
@@ -3802,6 +3802,7 @@ window.SITE={
   },
   {
    "org": "ibt",
+   "fb": "https://www.facebook.com/imambukharitrustbd",
    "name": "Imam Bukhari Trust",
    "url": "https://imambukharitrust.com/",
    "host": "imambukharitrust.com",
@@ -3809,6 +3810,7 @@ window.SITE={
   },
   {
    "org": "ris",
+   "fb": "https://www.facebook.com/resalahinternationalschool",
    "name": "Resalah International School",
    "url": "https://www.resalahbd.com/",
    "host": "resalahbd.com",
@@ -3817,11 +3819,21 @@ window.SITE={
   },
   {
    "org": "deeni",
+   "fb": "https://www.facebook.com/deeniinfotech",
    "name": "Deeni Info Tech",
    "url": "https://deeniinfotech.com/",
    "host": "deeniinfotech.com",
    "note": "Islamic apps & software",
    "mine": "Website images and banners, and the apps and organisation work shown there, include my work."
+  },
+  {
+   "org": "sabr",
+   "name": "Sabr Hajj & Umrah",
+   "url": "",
+   "fb": "https://www.facebook.com/sabrhajjumrahservices",
+   "host": "",
+   "note": "Hajj & Umrah services",
+   "mine": "Campaign posters, infographics and print on the page are my work."
   }
  ],
  "logos": {
