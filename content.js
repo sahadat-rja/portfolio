@@ -369,6 +369,7 @@ window.SITE={
   },
   {
    "id": "w03",
+   "hidden": true,
    "org": "sabr",
    "type": "design",
    "title": "Hajj & Umrah · a life-changing journey",
@@ -3542,9 +3543,23 @@ window.SITE={
      "w": 960,
      "h": 540,
      "cat": "vseries"
+  },
+  {
+   "id": "w257",
+   "org": "ibt",
+   "type": "design",
+   "title": "Sunnah Conference Bangladesh 2024 · jute bag",
+   "tag": "Print · Event merchandise",
+   "src": "work/ibt/design/sunnah-bag.webp",
+   "link": "",
+   "w": 1216,
+   "h": 1280,
+   "featured": true,
+   "cat": "print",
+   "year": "2024"
   }
  ],
- "hero": ["w15", "w31", "w46", "w47", "w198", "w01", "w16", "w32", "w200", "w02", "w17", "w151", "w202", "w03", "w23", "w171", "w206", "w05"],
+ "hero": ["w15", "w31", "w46", "w47", "w198", "w01", "w16", "w32", "w200", "w02", "w17", "w151", "w202", "w23", "w171", "w206", "w05"],
  "cats": [
   {
    "id": "poster",
