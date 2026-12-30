@@ -291,9 +291,9 @@ window.SITE={
   },
   {
    "id": "ris",
-   "year": "2024",
+   "year": "2025",
    "name": "Resalah International School",
-   "role": "Creative Designer · 2024 – Present",
+   "role": "Creative Designer · 2025 – Present",
    "desc": "The school's visual identity across digital and print, from admission campaigns to promotional films.",
    "chips": [
     "Branding",
