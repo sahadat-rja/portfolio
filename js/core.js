@@ -52,7 +52,7 @@ lb.innerHTML='<button class="x" type="button" aria-label="Close viewer">✕</but
 var lbi,lastFocus=null,lbl=[],opened=0;
 function fitPortrait(box){var im=box.querySelector('img');if(!im)return;var f=function(){if(im.naturalHeight>im.naturalWidth*1.1)box.classList.add('pt')};if(im.complete&&im.naturalWidth)f();else im.addEventListener('load',f)}
 function show(i){opened=(i+lbl.length)%lbl.length;var w=lbl[opened],h='',id=SH.ytId(w.link),im=w.thumb||w.src,hn=SH.host(w.link);
-  if(w.rv)h='<div class="lbr"><video src="'+E(w.rv)+'" poster="'+E(w.rp||im)+'" autoplay muted loop playsinline controls preload="auto"></video><p class="lbn">Preview clip · full video on '+hn+'</p></div>';
+  if(w.rv)h='<div class="lbr"><video src="'+E(w.rv)+'" poster="'+E(w.rp||im)+'" autoplay loop playsinline controls preload="auto"></video><p class="lbn">Preview clip · full video on '+hn+'</p></div>';
   else if(id)h='<div class="yt" data-id="'+E(id)+'"><img alt="" src="'+E(im)+'"><button type="button" class="ytp" aria-label="Play video: '+E(w.title)+'">'+SH.PLAY+'</button></div>';
   else if(w.type==='video'&&w.link)h='<a class="yt" href="'+E(SH.safe(w.link))+'" target="_blank" rel="noopener" aria-label="Watch on '+hn+': '+E(w.title)+' (opens in a new tab)"><img alt="" src="'+E(im)+'"><span class="ytp">'+SH.PLAY+'</span></a>';
   else if(w.images&&w.images.length>1){h='<img id="lbm" alt="'+E(w.title)+'" src="'+E(w.images[0].src)+'">'}

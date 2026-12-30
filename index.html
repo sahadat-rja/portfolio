@@ -476,12 +476,23 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         </div>
       </div>
     </div>
-    <div class="vr" id="vr" aria-labelledby="vr-h" hidden>
-      <div class="vrh"><div><span class="rlk"><i aria-hidden="true"></i>Reel show-reel</span><h3 id="vr-h">Reels</h3><p id="vr-p">Short vertical videos for Facebook and Instagram. Swipe or drag; the centre reel plays. Tap it to watch.</p></div>
-        <div class="vrc"><button class="ab2" id="vprev" type="button" aria-label="Previous reel">←</button><button class="ab2" id="vnext" type="button" aria-label="Next reel">→</button><button class="ab2 snd" id="vsnd" type="button" hidden aria-pressed="false" aria-label="Turn sound on"></button></div></div>
-      <div class="rl-amb" id="rlamb" aria-hidden="true"></div>
-      <div class="rl" id="rl"><div class="rl-track" id="rlt" tabindex="0" aria-label="Reels. Left and right arrow keys move, Enter opens the reel."><ul class="rl-list" id="rll"></ul></div></div>
-      <div class="rl-info"><b id="vt"></b><span id="vm"></span><span class="vn" id="vn" aria-hidden="true"></span><p class="vh" id="vs" role="status" aria-live="polite"></p></div>
+    <div class="vr rlx" id="vr" aria-labelledby="vr-h" hidden>
+      <div class="vrh"><div><h3 id="vr-h">Reels</h3><p>Short vertical videos for Facebook and Instagram. Each reel plays by itself and moves on to the next; tap the centre reel to watch it large with sound.</p></div></div>
+      <div class="rl2" id="rl2">
+        <div class="rl-amb" id="rlamb" aria-hidden="true"><i></i><i></i></div>
+        <span class="rl-tag" aria-hidden="true">Reel show-reel</span>
+        <div class="rl-vp" id="rlvp" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Reels. Left and right arrow keys move, Enter opens the reel."><div class="rl-st" id="rlst"></div></div>
+        <div class="rl-bar"><div class="rl-cap"><small id="rlk">Reel</small><b id="rlo"></b></div>
+          <div class="rl-ct">
+            <button class="rb" id="rbp" type="button" aria-label="Previous reel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <span class="rl-n" id="rln" aria-hidden="true">01 / 08</span>
+            <button class="rb" id="rbt" type="button" aria-label="Pause show reel" aria-pressed="false"><svg class="ps" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h3v14H8zM13 5h3v14h-3z" fill="currentColor"/></svg><svg class="py" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button>
+            <button class="rb" id="rbs" type="button" aria-label="Turn sound on" aria-pressed="false"><svg class="mu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M16 9.5l5 5M21 9.5l-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="un" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+            <button class="rb" id="rbn" type="button" aria-label="Next reel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div></div>
+        <div class="rl-pg" aria-hidden="true"><i id="rlpg"></i></div>
+        <p class="vh" id="rls" role="status" aria-live="polite"></p>
+      </div>
     </div>
     <div class="dg" id="vg" hidden>
       <div class="vrh"><div><h3 id="vg-h">All videos &amp; reels</h3><p>Promo films, series, Facebook videos and reels. The best work comes first; use See more for the rest.</p></div></div>
