@@ -69,7 +69,7 @@ SH.ready.then(function(S){
   var P=S.profile||{};
   if(P.tagline){$('hTag').textContent=P.tagline}
   if(P.roles){$('hRoles').textContent=P.roles}
-  if(P.cv){['cvH','cvC'].forEach(function(id){var b=$(id);if(!b)return;b.href=/^(https?:|blob:|work\/|cv\/)/i.test(P.cv)?P.cv:'#';b.textContent=P.cvLabel||'Download CV';b.hidden=false;b.removeAttribute('target');b.setAttribute('download','Sahadat-Hossain-CV.pdf');b.addEventListener('click',cvDl)})}
+  if(P.cv){['cvH','cvC'].forEach(function(id){var b=$(id);if(!b)return;b.href=/^(https?:|blob:|data:|work\/|cv\/)/i.test(P.cv)?P.cv:'#';b.textContent=P.cvLabel||'Download CV';b.hidden=false;b.removeAttribute('target');b.setAttribute('download','Sahadat-Hossain-CV.pdf');b.addEventListener('click',cvDl)})}
   [].forEach.call(D.querySelectorAll('.ncv,.mcv'),function(b){b.removeAttribute('target');b.addEventListener('click',cvDl)});
   (function(){var R=(S.refs||[]).filter(function(r){return r&&r.name&&!r.hidden}),sec=$('refs');if(!R.length)return;
     sec.hidden=false;$('rfg').innerHTML=R.map(function(r){var ct='';if(r.email)ct+='<a href="mailto:'+E(r.email)+'">'+E(r.email)+'</a>';if(r.phone)ct+='<a href="tel:'+E(r.phone)+'">'+E(r.phone)+'</a>';
