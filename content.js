@@ -432,6 +432,7 @@ window.SITE={
   },
   {
    "id": "w08",
+   "hidden": true,
    "org": "sabr",
    "type": "design",
    "title": "উমরাহ · বাবার সাথে",
@@ -444,6 +445,7 @@ window.SITE={
   },
   {
    "id": "w09",
+   "hidden": true,
    "org": "sabr",
    "type": "design",
    "title": "উমরাহর ল্যাগেজ · কী নেবেন?",
