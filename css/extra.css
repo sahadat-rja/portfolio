@@ -538,3 +538,5 @@ input,textarea,[contenteditable=""],[contenteditable="true"]{cursor:text}
 .sites .sl{flex-direction:column;gap:8px}
 .sites .sl a{font-size:13px;overflow-wrap:anywhere}
 .sites .sl a{letter-spacing:.03em;white-space:nowrap;overflow-wrap:normal}
+.nav .ncv{color:var(--a);font-weight:600}
+.mnav a.mcv{color:var(--a)}

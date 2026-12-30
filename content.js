@@ -192,7 +192,7 @@ window.SITE={
    "id": "deeni",
    "year": "2022",
    "name": "Deeni Info Tech",
-   "role": "Project Co-ordinator · 2022 – Present",
+   "role": "Project Co-ordinator · 2022 – 2026",
    "desc": "I began as a graphic designer, creating posters, banners and promo videos for the company's Quran and Zakat apps, and later took on the software data and data entry work behind them.",
    "chips": [
     "Graphic design",
@@ -3561,7 +3561,7 @@ window.SITE={
    "year": "2024"
   }
  ],
- "hero": ["w15", "w31", "w46", "w47", "w198", "w01", "w16", "w32", "w200", "w02", "w17", "w151", "w202", "w23", "w171", "w206", "w05"],
+ "hero": ["w01", "w198", "w31", "w46", "w16", "w200", "w32", "w47", "w02", "w202", "w151", "w23", "w15", "w206", "w171", "w05", "w17"],
  "cats": [
   {
    "id": "poster",
