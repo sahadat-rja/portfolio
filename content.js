@@ -3973,7 +3973,7 @@ window.SITE={
 /* photos: portraits and behind-the-scenes (owner's own camera photos) */
 window.SITE.me={
  about:{src:"photos/conference.webp",w:1400,h:786,alt:"Sahadat Hossain speaking at a conference"},
- contact:{src:"photos/park-head.webp",w:800,h:1000,alt:"Portrait of Sahadat Hossain"}
+ contact:{src:"photos/headshot.webp",w:800,h:1000,alt:"Portrait of Sahadat Hossain"}
 };
 window.SITE.ops={
  title:"Live & technical operations",
