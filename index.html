@@ -477,9 +477,10 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       </div>
     </div>
     <div class="vr" id="vr" aria-labelledby="vr-h" hidden>
-      <div class="vrh"><div><h3 id="vr-h">Videos</h3><p id="vr-p">Swipe or drag. The centre video plays silently, tap it to watch with sound.</p></div>
-        <div class="vrc"><button class="ab2" id="vprev" type="button" aria-label="Previous video">←</button><button class="ab2" id="vnext" type="button" aria-label="Next video">→</button><button class="ab2 snd" id="vsnd" type="button" aria-pressed="false" aria-label="Turn sound on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="w" d="M15.5 9.2a4 4 0 010 5.6M18 7a7.4 7.4 0 010 10"/><path class="x" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button></div></div>
-      <div class="rl" id="rl"><div class="rl-track" id="rlt" tabindex="0" aria-label="Videos. Left and right arrow keys move, Enter opens the video."><ul class="rl-list" id="rll"></ul></div></div>
+      <div class="vrh"><div><span class="rlk"><i aria-hidden="true"></i>Reel show-reel</span><h3 id="vr-h">Reels</h3><p id="vr-p">Short vertical videos for Facebook and Instagram. Swipe or drag; the centre reel plays. Tap it to watch.</p></div>
+        <div class="vrc"><button class="ab2" id="vprev" type="button" aria-label="Previous reel">←</button><button class="ab2" id="vnext" type="button" aria-label="Next reel">→</button><button class="ab2 snd" id="vsnd" type="button" hidden aria-pressed="false" aria-label="Turn sound on"></button></div></div>
+      <div class="rl-amb" id="rlamb" aria-hidden="true"></div>
+      <div class="rl" id="rl"><div class="rl-track" id="rlt" tabindex="0" aria-label="Reels. Left and right arrow keys move, Enter opens the reel."><ul class="rl-list" id="rll"></ul></div></div>
       <div class="rl-info"><b id="vt"></b><span id="vm"></span><span class="vn" id="vn" aria-hidden="true"></span><p class="vh" id="vs" role="status" aria-live="polite"></p></div>
     </div>
     <div class="dg" id="vg" hidden>
@@ -569,7 +570,7 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </section>
 <section class="sec" id="sites" aria-labelledby="st-h">
   <div class="w">
-    <div class="sh"><span class="k">05 · Websites</span><h2 id="st-h">Sites I work with</h2><p>Four organisations, each with its own website.</p></div>
+    <div class="sh"><span class="k">05 · Websites &amp; pages</span><h2 id="st-h">Sites I work with</h2><p>The organisations I work with: their websites and Facebook pages.</p></div>
     <ul class="sites" id="sitel"></ul>
     <p class="lgn">Logos and names belong to their organisations and appear here only as credits for my work with them.</p>
   </div>
@@ -580,10 +581,10 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <figure class="cph" id="cph" hidden></figure>
       <div><span class="k">06 · Contact</span><h2 id="ct-h" style="margin-top:14px">Let’s create something meaningful</h2><p>Brand identity, design, video or live production for your organisation: tell me what you need and I will get back to you.</p></div>
       <div class="clist">
-        <a class="cl wa" id="kWa" href="https://wa.me/8801773999517?text=Hello%20Sahadat%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener"><span>WhatsApp (fastest)</span><b>+880 1773 999517</b></a>
-        <a class="cl" id="kEm" href="mailto:sahadat.rja@gmail.com"><span>Email</span><b>sahadat.rja@gmail.com</b></a>
-        <a class="cl" id="kPh" href="tel:+8801773999517"><span>Call</span><b>+880 1773 999517</b></a>
-        <a class="cl" href="https://ibdalabz.com/" target="_blank" rel="noopener"><span>Agency</span><b>ibdalabz.com ↗</b></a>
+        <a class="cl wa" id="kWa" href="https://wa.me/8801773999517?text=Hello%20Sahadat%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener"><i class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2a9.7 9.7 0 0 0-8.3 14.8L2.4 21.8l4.9-1.3A9.7 9.7 0 1 0 12 2.2Zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 19.9Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg></i><span class="cx"><small>WhatsApp · fastest</small><b>+880 1773 999517</b></span></a>
+        <a class="cl" id="kEm" href="mailto:sahadat.rja@gmail.com"><i class="ci"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></i><span class="cx"><small>Email</small><b>sahadat.rja@gmail.com</b></span></a>
+        <a class="cl" id="kPh" href="tel:+8801773999517"><i class="ci"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h3.5l1.6 4-2.2 1.4a11 11 0 0 0 6.7 6.7l1.4-2.2 4 1.6V19a1.5 1.5 0 0 1-1.6 1.5A16 16 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4Z"/></svg></i><span class="cx"><small>Call</small><b>+880 1773 999517</b></span></a>
+        <a class="cl" href="https://ibdalabz.com/" target="_blank" rel="noopener"><i class="ci"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3Z"/></svg></i><span class="cx"><small>Agency</small><b>ibdalabz.com ↗</b></span></a>
         <div class="cact"><a class="btn pri" id="kWa2" href="https://wa.me/8801773999517?text=Hello%20Sahadat%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">Chat on WhatsApp<span class="vh"> (opens in a new tab)</span></a><a class="btn gh" href="mailto:sahadat.rja@gmail.com">Send an email</a><a class="btn gh" id="cvC" href="#" target="_blank" rel="noopener" hidden>Download CV</a><button class="btn gh" id="kCopy" type="button">Copy email</button><span class="copied" id="kOk" role="status"></span></div>
       </div>
     </div>
